@@ -1,3 +1,5 @@
+
+
 user email
 confirm email
 
@@ -7,4 +9,10 @@ confirm password
 username
 
 date of birth 
+
+sign up button
+     and
+sign in button
+
+
 
