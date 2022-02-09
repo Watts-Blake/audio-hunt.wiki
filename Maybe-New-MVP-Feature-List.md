@@ -31,6 +31,16 @@ Logged out users are directed to the home page (where top upvoted discussions ar
 * Read a users downloaded list (products hunted)
 * Read a users follower and follows count
 
+## 3. Songs/Posts (products)
+### Each logged in user can:
+* Create a new song/post (link and album art)
+* Read the song page and song discussion
+* Update their song/post
+* Delete their song/post
+### All users can:
+* Read a song discussion
+* Read how many comments a post has
+* Read upvotes on a song
 
 ## 3. Song Discussion Page (product discussion)
 ### All users can
