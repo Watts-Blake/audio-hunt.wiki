@@ -42,11 +42,11 @@ Logged out users are directed to the home page (where top upvoted discussions ar
 * Update their own comments or upvote decision on a discussion (product)
 * Delete own their comments on a discussion
 
-## 3. Search (Users or Songs)
+## 4. Search (Users or Songs)
 All users can search for a user or a song
 Users can sort by number of comments/upvotes/recent
 
-## 4. (BONUS) Genre of Discussions (Collections)
+## 5. (BONUS) Genre of Discussions (Collections)
 
 ### Logged in users can 
 * Create a genre (collection) for types of music discussions
