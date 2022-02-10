@@ -75,13 +75,13 @@ Acceptance Criteria
         * email
         * website
         * profile picture
-             Once I am done updating my settings I want to be able to click a button to save my changes and redirect me back to my profile page upon clicking.
+* Once I am done updating my settings I want to be able to click a button to save my changes and redirect me back to my profile page upon clicking.
         * I want to be able to click a button that will take me to a page to update my post
-            Upon clicking on that button I want to be able to update the context of my post.
-            Once I am finished updating my post I would like a button that would save my updated post and redirect me back to my profile page upon clicking.
+* Upon clicking on that button I want to be able to update the context of my post.
+* Once I am finished updating my post I would like a button that would save my updated post and redirect me back to my profile page upon clicking.
         * I want to be able to click a button that will take me to a page to update my comment
-            Upon clicking on that button I want to be able to update the context of my comment.
-            Once I am finished updating my comment I would like a button that would save my updated comment and redirect me back to my profile page upon clicking.
+* Upon clicking on that button I want to be able to update the context of my comment.
+* Once I am finished updating my comment I would like a button that would save my updated comment and redirect me back to my profile page upon clicking.
 
 ### As logged in user, I would like to
 * (Delete) be able to change my account status to inactive so that I can take a break from Audio Hunt
