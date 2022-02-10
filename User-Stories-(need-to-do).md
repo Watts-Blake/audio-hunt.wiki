@@ -21,10 +21,9 @@
 * * have the form repopulated with my valid entries (except my password).
 
 ## 2. Profile Page
-### As a user I want to be able to
-    * Create a new song discussion post from my user profile page.
+### As a user logged in user I want to be able to
+* Create a new song discussion post from my user profile page.
 Acceptance Criteria
-
     * Will have a button that when clicked will take me to a form to fill out
         * That form will accept the
             * Song in discussion
@@ -34,10 +33,10 @@ Acceptance Criteria
         * The form will have a button that when clicked
 
 ### As a logged in user I want to be able to
-    * Read my profile information so that I can see all the information regarding my account
+* Read my profile information so that I can see all the information regarding my account
 Acceptance Criteria
 
-   * I should be able to read my:
+* I should be able to read my:
         * username
         * display name
         * what day I joined on
@@ -50,16 +49,32 @@ Acceptance Criteria
         * (bonus) songs I've up-voted
         * (bonus) my daily streak for visiting the website
 
-### As a logged in user I would like to be able to
-    * Update my profile settings, song discussion posts and comments on posts so that I can keep my account and content up to date.
+### As a logged in or anonymous user I want to be able to
+* Read another users profile information so that I can see all the information regarding my account
 Acceptance Criteria
 
-        * I want to be able to click a button that can take me to a page to edit my profile
-            Upon being redirected to my settings page I want to be able to update my
-                * display name
-                * email
-                * website
-                * profile picture
+* I should be able to read another users
+        * username
+        * display name
+        * what day they joined on
+        * song discussions they have posted
+        * bio
+        * personal website link
+        * genre preferences
+        * the most recent song discussions they have commented on
+        * (bonus) songs they have up-voted
+        * (bonus) their daily streak for visiting the website
+
+### As a logged in user I would like to be able to
+* Update my profile settings, song discussion posts and comments on posts so that I can keep my account and content up to date.
+Acceptance Criteria
+
+* I want to be able to click a button that can take me to a page to edit my profile
+* Upon being redirected to my settings page I want to be able to update my
+        * display name
+        * email
+        * website
+        * profile picture
              Once I am done updating my settings I want to be able to click a button to save my changes and redirect me back to my profile page upon clicking.
         * I want to be able to click a button that will take me to a page to update my post
             Upon clicking on that button I want to be able to update the context of my post.
@@ -69,7 +84,7 @@ Acceptance Criteria
             Once I am finished updating my comment I would like a button that would save my updated comment and redirect me back to my profile page upon clicking.
 
 ### As logged in user, I would like to
-    * (Delete) be able to change my account status to inactive so that I can take a break from Audio Hunt
+* (Delete) be able to change my account status to inactive so that I can take a break from Audio Hunt
 Acceptance Criteria
 
     * I want to be able to click a button that will pop up a message for me to confirm deactivation of my account
