@@ -54,7 +54,7 @@
 ## 2. Profile Page ------------------------------
 ### As a user logged in user I want to be able to
 * Create a new song discussion post from my user profile page.
-Acceptance Criteria
+#### Acceptance Criteria
     * Will have a button that when clicked will take me to a form to fill out
         * That form will accept the
             * Song in discussion
@@ -65,7 +65,7 @@ Acceptance Criteria
 
 ### As a logged in user I want to be able to
 * Read my profile information so that I can see all the information regarding my account
-Acceptance Criteria
+#### Acceptance Criteria
 
 * I should be able to read my:
         * username
@@ -82,7 +82,7 @@ Acceptance Criteria
 
 ### As a logged in or anonymous user I want to be able to
 * Read another users profile information so that I can see all the information regarding my account
-Acceptance Criteria
+#### Acceptance Criteria
 
 * I should be able to read another users
         * username
@@ -98,7 +98,7 @@ Acceptance Criteria
 
 ### As a logged in user I would like to be able to
 * Update my profile settings, song discussion posts and comments on posts so that I can keep my account and content up to date.
-Acceptance Criteria
+#### Acceptance Criteria
 
 * I want to be able to click a button that can take me to a page to edit my profile
 * Upon being redirected to my settings page I want to be able to update my
@@ -116,14 +116,14 @@ Acceptance Criteria
 
 ### As logged in user, I would like to
 * (Delete) be able to change my account status to inactive so that I can take a break from Audio Hunt
-Acceptance Criteria
+#### Acceptance Criteria
 
     * I want to be able to click a button that will pop up a message for me to confirm deactivation of my account
     * Once I click the 'OK' button, my account status should change to inactive and I should be logged out and redirected to the home page as an anonymous user.
 
 ## 3. Search ------------------------------
 ### As a logged in or anonymous user I want to be able to use a search bar in order to search for a user or song discussion that I am interested in.
-Acceptance Criteria
+#### Acceptance Criteria
 * I should be able to click inside of a search bar that is located on any page of this application
 * upon clicking on this search bar I should be able to type a relevant query of something that I am interested in.
 * once I am finished typing I would like to either press enter or click a button that will redirect me to a search results page 
