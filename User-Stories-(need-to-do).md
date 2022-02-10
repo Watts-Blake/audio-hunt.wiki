@@ -89,3 +89,11 @@ Acceptance Criteria
 
     * I want to be able to click a button that will pop up a message for me to confirm deactivation of my account
     * Once I click the 'OK' button, my account status should change to inactive and I should be logged out and redirected to the home page as an anonymous user.
+
+## 3. Search
+As a logged in or anonymous user I want to be able to use a search bar in order to search for a user or song discussion that I am interested in.
+Acceptance Criteria
+    * I should be able to click inside of a search bar that is located on any page of this application
+    * upon clicking on this search bar I should be able to type a relevant query of something that I am interested in.
+    * once I am finished typing I would like to either press enter or click a button that will redirect me to a search results page 
+    * that search result page should READ relevant song discussions or profiles to what I searched.
