@@ -1,92 +1,51 @@
-### User Stories
-## Users
-# Sign Up
-* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+# USER STORIES
 
-* * When I'm on the /signup page:
+## 1. SIGN UP
+### As an anonymous user, I would like to create a new user account so that I can access all of the sites functionality
+#### ACCEPTANCE CRITERIA:
+* I would like to click a button that takes me to the sign up page
+* I want to enter:
+* * my email
+* * username
+* * preferred password (and confirm password)
+* * a required button that can be checked to verify that I am at least 16 y/o
+* * captcha to verify that I am not a robot
 
-* * * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+* I want to click a 'continue' button to take me to another page so I can enter in:
+* * a bio
+* * personal website
+* * (bonus) genres that I'm interested in
+* Once I finish set up, I want to be redirected to my new profile page
+* If I enter invalid data on the sign-up form:
+* * I would like to be informed of the validations I failed to pass
+* * have the form repopulated with my valid entries (except my password).
 
-* * * I would like a required button that can be checked to verify if i am atleast 16 years of age
+### As a logged in user, I would like to be able to look at my new profile information so that I can see all the information regarding my account
+#### ACCEPTANCE CRITERIA:
+* I should be able to see my:
+* * username
+* * display name
+* * what day I joined on
+* * song discussions that I have posted
+* * bio
+* * personal website
+* * genre preferences
+* * the most recent song discussions I have commented on
+* * (bonus) songs I've up-voted
+* * (bonus) my daily streak for visiting the website
+* I would like to click a button anywhere on the site that can take me to my profile page
 
-* * * I would like a captcha to verify that i am not a robot.
+### As a logged in user, I would like to edit my profile page/settings so that I can keep my account up to date
+#### ACCEPTANCE CRITERIA:
+* I want to be able to click a button that can take me to a page to edit my profile
+* I want to be able to edit my:
+* * display name
+* * email
+* * website
+* * profile picture
+* Once I'm done editing I want to be able to click a button to save my changes and get redirected back to my profile page
 
-* * * I would like a button that would submit my information to make a new user and confirm agreement to terms and privacy policy.
-
-* * * I would like the website to log me in upon successful completion of the sign-up form.
-
-* * * I would like this button to redirect to my profile page.
-
-* * So that I can seamlessly access the site's functionality
-
-
-
-* * If I enter invalid data on the sign-up form:
-
-* * * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-
-* * So that I can try again without needing to refill forms I entered valid data into.
-
-
-# Log in
-
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-
-* * When I'm on the /login page:
-
-* * * I would like to be able to enter my email or username and password on a clearly laid out form.
-
-* * * I would like the website to log me in upon successful completion of the log-up form.
-
-* * So that I can seamlessly access the site's functionality
-
-* * If I enter invalid data on the log-up form.
-
-* * * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-
-* * So that I can try again without needing to refill forms I entered valid data into.
-
-
-# Demo User
-
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-* * When I'm on either the /signup or /login pages:
-* * * I can click on a Demo User button to log me in and allow me access as a normal user.
-* * So that I can test the site's features and functionality without needing to stop and enter credentials.
-# Log Out
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-* * While on any page of the site:
-* * * I can log out of my account and be redirected to a page displaying recent Comments.
-* * So that I can easily log out to keep my information secure.
-## Comments
-# Create Comments
-* As a logged in user, I want to be able to post new Comments.
-* * When I'm on the /new-fauxtweet page:
-* * * I can write and submit a new FauxTweet.
-* * So that I can share my thoughts and memes with my friends.
-# Viewing Comments
-* As a logged in or logged out user, I want to be able to view a selection of the most recent Comments.
-
-* * When I'm on the /Comments page:
-* * * I can view the ten most recently posted Comments.
-* * So that I can read and interact with the thoughts and memes of my friends.
-* As a logged in or logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-
-* * When I'm on the /Comments/:id page:
-* * * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-* * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
- #
-***
-Updating Comments
-* As a logged in user, I want to be able to edit my Comments by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-* * When I'm on the /Comments, /Comments/:id, or /users/:id/Comments pages:
-* * * I can click "Edit" to make permanent changes to Comments I have posted.
-* * So that I can fix any errors I make in my Comments.
-# Deleting Comments
-* As a logged in user, I want to be able to delete my Comments by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-* * When I'm on the /Comments, /Comments/:id, or /users/:id/Comments pages:
-* * * I can click "Delete" to permanently delete a FauxTweet I have posted.
-* * So that when I realize I shouldn't have publicly said something, I can easily remove it.
-***
-
-***
+### As a logged in user, I would like to be able to change my account status to inactive so that I can take a break from Audio Hunt
+#### ACCEPTANCE CRITERIA:
+* I want to be able to click a button that will pop up a message for me to confirm deactivation of my account
+* Once I click the 'OK' button, my account status should change to inactive and I should be logged out and redirected to the home page as an anonymous user
