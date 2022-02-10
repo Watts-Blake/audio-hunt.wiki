@@ -1,6 +1,6 @@
 # USER STORIES
 
-## 1. SIGN UP --------------------------------------------------------------------
+## 1. SIGN UP ------------------------------
 ### As an anonymous user, I would like to create a new user account so that I can access all of the sites functionality
 #### ACCEPTANCE CRITERIA:
 * I would like to click a button that takes me to the sign up page
@@ -51,7 +51,7 @@
 * Once I click the 'OK' button, my account status should change to inactive and I should be logged out and redirected to the home page as an anonymous user
 
 
-## 2. Profile Page --------------------------------------------------------------------
+## 2. Profile Page ------------------------------
 ### As a user logged in user I want to be able to
 * Create a new song discussion post from my user profile page.
 Acceptance Criteria
@@ -121,7 +121,7 @@ Acceptance Criteria
     * I want to be able to click a button that will pop up a message for me to confirm deactivation of my account
     * Once I click the 'OK' button, my account status should change to inactive and I should be logged out and redirected to the home page as an anonymous user.
 
-## 3. Search --------------------------------------------------------------------
+## 3. Search ------------------------------
 ### As a logged in or anonymous user I want to be able to use a search bar in order to search for a user or song discussion that I am interested in.
 Acceptance Criteria
 * I should be able to click inside of a search bar that is located on any page of this application
@@ -130,7 +130,7 @@ Acceptance Criteria
 * that search result page should READ relevant song discussions or profiles to what I searched.
 
 
-## 4. SONG DISCUSSION --------------------------------------------------------------------
+## 4. SONG DISCUSSION ------------------------------
 ### As a logged in user, I would like to create a new comment so that I can discuss songs that I feel strongly about
 #### ACCEPTANCE CRITERIA:
 * I would like to have a text input on a song page that allows me to type my comment before submitting it
