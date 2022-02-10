@@ -21,7 +21,7 @@
 * * have the form repopulated with my valid entries (except my password).
 
 ## 2. Profile Page
-# As a user I want to be able to
+### As a user I want to be able to
     * Create a new song discussion post from my user profile page.
 Acceptance Criteria
 
@@ -33,7 +33,7 @@ Acceptance Criteria
             * Genre Tag of the post (Bonus)
         * The form will have a button that when clicked
 
-# As a logged in user I want to be able to
+### As a logged in user I want to be able to
     * Read my profile information so that I can see all the information regarding my account
 Acceptance Criteria
 
@@ -50,7 +50,7 @@ Acceptance Criteria
         * (bonus) songs I've up-voted
         * (bonus) my daily streak for visiting the website
 
-# As a logged in user I would like to be able to
+### As a logged in user I would like to be able to
     * Update my profile settings, song discussion posts and comments on posts so that I can keep my account and content up to date.
 Acceptance Criteria
 
@@ -68,7 +68,7 @@ Acceptance Criteria
             Upon clicking on that button I want to be able to update the context of my comment.
             Once I am finished updating my comment I would like a button that would save my updated comment and redirect me back to my profile page upon clicking.
 
-# As logged in user, I would like to
+### As logged in user, I would like to
     * (Delete) be able to change my account status to inactive so that I can take a break from Audio Hunt
 Acceptance Criteria
 
