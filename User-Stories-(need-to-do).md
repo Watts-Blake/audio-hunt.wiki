@@ -153,3 +153,96 @@
 ### As a logged in user, I would like to delete my comments so that I can make sure no one sees my mistakes
 #### ACCEPTANCE CRITERIA:
 * I would like to click a 'delete' button on my comment that will visibly remove my comment from the song discussion, as well as my profile page
+
+
+## 5. Song/Posts(list of song/posts) ------------------------------
+### As a logged in / anonymous user, I would like to 
+`Read the list of song/posts so that I can see the highest rated song/posts and highest rated comments (or the latest song/posts & comments?)`
+
+* Acceptance Criteria
+	- I should be able to `READ`:
+		-	the highest rated song/posts and highest rated comments on the home page (/posts) that displays:
+			- headline(title of song/posts)
+			- short description
+			- amount of up-votes (button)
+			- amount of comments
+
+
+`Click on one of the song/posts so that I can go to the song discussion page`
+
+* Acceptance Criteria
+	- I should be able to:
+		- click on each songs/posts that it sends me to the song discussion page (/posts/:postId)
+
+### As a logged in user, I would like to 
+`Up-vote/un-vote for a post without refreshing the page so that I can keep reading other posts without going back to the top of the page or going to the song discussion page`
+
+* Acceptance Criteria
+	- I should be able to:
+		- see which songs/posts I have up-voted from the color of the up-vote buttons
+		- `(CREATE?)`click on an up-vote button on a song/post
+		- increment the amount of up-vote by 1 & change button's color right away (without refreshing the page)
+		- un-vote`(UPDATE/DELETE?)`, then decrement the amount of up-vote by 1 and change the color back to default if I click the button that I have already up-voted
+
+	- Other logged in users/anonymous users shouldn't be able to:
+		- see which song/posts I have up-voted
+		- un-vote what I have up-voted
+
+	- Anonymous users shouldn't be able to:
+		- up-vote, and if they clicked on the button it will send them to the sign-up/log-in page (`/users/signup` or `/users/login` )
+
+
+`Post a song so that I can discuss about a song with other users`
+* Acceptance Criteria
+	- I should be able to:
+		- see a `CREATE POST` button and click on it
+		- go to the create post page (/posts/new)
+		- fill out the following form on the page:
+			- title of a song/post
+			- short description of a song/post
+			- link to the song
+			- details of a song/post
+		- see a button to submit the post
+		- see a button to cancel the post
+		- go to my newly created post if I click the submit button (/posts/:postId) and `READ` my post
+		- go to home page if I click the cancel button (/posts)
+
+	- anonymous users shouldn't be able to:
+		- see the Create Post button
+
+`Edit my post so that I can change the title, short descriptions, link and details`
+* Acceptance Criteria
+	- I should be able to:
+		- see an edit (`UPDATE`) button only on my post (/posts/:postId)
+		- go to the editing page of my post (/posts/:postId/edit) if I click the button
+		- see the following form on the editing page with original information I have originally filled:
+			- title of a song/post
+			- short description of a song/post
+			- link to the song
+			- details of a song/post
+		- see a button to confirm my edition on the pop-up
+		- see a button to cancel my edition on the pop-up
+		- go to my page with updated information (/posts/:postId) if I click the submit button 
+		- go to my post with original information (/posts/:postId) if I click the cancel button
+	
+	- anonymous or other logged in users shouldn't be able to:
+		- see the Edit button on my post
+		- visit the editing page of my post(/posts/edit)
+
+
+`Delete my post so that everybody can no longer see or discuss on the post`
+* Acceptance Criteria
+	- I should be able to:
+		- see a `DELETE` button on my post (/posts/:postId)
+		- see a pop-up to confirm my deletion
+		- see a button to confirm my deletion on the pop-up
+		- see a button to cancel my deletion on the pop-up
+		- go to home page if I click the delete button (/posts)
+		- stay at my post if I click the cancel button and the pop-up goes away
+		
+	- I should not be able to:
+		- see the deleted post
+		- go to my deleted post(/posts/:postId) and inform me 404 status
+
+	- anonymous or other logged in users shouldn't be able to:
+		- see the Delete button on my post
