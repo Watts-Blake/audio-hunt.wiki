@@ -32,6 +32,11 @@
 - `GET /users/:id` - Get a user's profile page
 - `GET /users/:id/edit` - Get the edit page for the user's profile page
 
+## /users/:id/comments
+**USER COMMENTS PAGE** 
+- `GET /users/:id/comments` - Get all of the user's comments on every song page
+
+
 
 <!-- - POST /users/:id API ROUTE -->
 <!-- DELETE API ROUTE -->
