@@ -16,7 +16,7 @@ This page displays a signup form.
 This page displays homepage that displays the top 20 songs/posts (or latest songs/posts)
 <!-- is / our homepage routes?? or /posts ? -->
 - GET /
-- GET /posts **=> Redirect to /**
+- GET /posts **(redirects to GET "/")**
 
 ## /posts/:id
 **Song Posts**
@@ -25,7 +25,7 @@ This page displays a particular song post and all of the comments on that post.
 
 - **Get a song post** GET /posts/:id
 - **Get a form to create a song post** GET /posts/add
-- **Get a song post** POST /posts/
+- **Post a song post** POST /posts/
 - **Get the edit page for a song post** GET /posts/:id/edit
 - **Update a song post** POST /posts/:id
 - **Get the delete page for a song post** GET /posts/:id/delete
