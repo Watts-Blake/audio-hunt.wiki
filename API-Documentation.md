@@ -2,8 +2,6 @@
 ***
 ### /USERS
 
-#### `POST /users` - An anonymous user can create an account.
-
 #### `POST /users/:id` - A logged in user can update their user account.
 
 #### `DELETE /users/:id` - A logged in user can change their active status to false on their account.
