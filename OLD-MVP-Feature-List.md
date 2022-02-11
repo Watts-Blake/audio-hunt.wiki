@@ -1,9 +1,7 @@
 # USER STORIES
 
 ## 1. SIGN UP
-As an anonymous user, I would like to 
-
-`create a new user account so that I can access all of the sites functionality`
+As an anonymous user, I would like to **create a new user account so that I can access all of the sites functionality**
 
 - ACCEPTANCE CRITERIA:
 	* I would like to click a button that takes me to the sign up page
@@ -24,9 +22,7 @@ As an anonymous user, I would like to
 		* have the form repopulated with my valid entries (except my password).
 
 
-As a logged in user, I would like to 
-
-`be able to look at my new profile information so that I can see all the information regarding my account`
+As a logged in user, I would like to **be able to look at my new profile information so that I can see all the information regarding my account**
 - ACCEPTANCE CRITERIA:
 	* I should be able to see my:
 		* username
@@ -42,9 +38,7 @@ As a logged in user, I would like to
 	* I would like to click a button anywhere on the site that can take me to my profile page
 
 
-As a logged in user, I would like to 
-
-`edit my profile page/settings so that I can keep my account up to date`
+As a logged in user, I would like to **edit my profile page/settings so that I can keep my account up to date**
 - ACCEPTANCE CRITERIA:
 	* I want to be able to click a button that can take me to a page to edit my profile
 	* I want to be able to edit my:
@@ -55,18 +49,14 @@ As a logged in user, I would like to
 	* Once I'm done editing I want to be able to click a button to save my changes and get redirected back to my profile page
 
 
-As a logged in user, I would like to 
-
-`be able to change my account status to inactive so that I can take a break from Audio Hunt`
+As a logged in user, I would like to **be able to change my account status to inactive so that I can take a break from Audio Hunt**
 - ACCEPTANCE CRITERIA:
 	* I want to be able to click a button that will pop up a message for me to confirm deactivation of my account
 	* Once I click the 'OK' button, my account status should change to inactive and I should be logged out and redirected to the home page as an anonymous user
 
 ***
 ## 2. Profile Page
-As a user logged in user I want to be able to
-
-`Create a new song discussion post from my user profile page.`
+As a user logged in user I want to be able to **Create a new song discussion post from my user profile page.**
 - Acceptance Criteria
 	* Will have a button that when clicked will take me to a form to fill out
 		- That form will accept the
@@ -76,9 +66,7 @@ As a user logged in user I want to be able to
 			* Genre Tag of the post (Bonus)
 		* The form will have a button that when clicked
 
-As a logged in user I want to be able to
-
-`Read my profile information so that I can see all the information regarding my account`
+As a logged in user I want to be able to **Read my profile information so that I can see all the information regarding my account**
 - Acceptance Criteria
 	* I should be able to read my:
 		* username
@@ -93,9 +81,7 @@ As a logged in user I want to be able to
 		* (bonus) songs I've up-voted
 		* (bonus) my daily streak for visiting the website
 
-As a logged in or anonymous user I want to be able to
-
-`Read another users profile information so that I can see all the information regarding my account`
+As a logged in or anonymous user I want to be able to **Read another users profile information so that I can see all the information regarding my account**
 
 - Acceptance Criteria
 	* I should be able to read another users
@@ -110,9 +96,7 @@ As a logged in or anonymous user I want to be able to
 		* (bonus) songs they have up-voted
 		* (bonus) their daily streak for visiting the website
 
-As a logged in user I would like to be able to
-
-`Update my profile settings, song discussion posts and comments on posts so that I can keep my account and content up to date.`
+As a logged in user I would like to be able to **Update my profile settings, song discussion posts and comments on posts so that I can keep my account and content up to date.**
 
 - Acceptance Criteria
 
@@ -130,9 +114,7 @@ As a logged in user I would like to be able to
 	* Upon clicking on that button I want to be able to update the context of my comment.
 	* Once I am finished updating my comment I would like a button that would save my updated comment and redirect me back to my profile page upon clicking.
 
-As logged in user, I would like to
-
-`(Delete) be able to change my account status to inactive so that I can take a break from Audio Hunt`
+As logged in user, I would like to **(Delete) be able to change my account status to inactive so that I can take a break from Audio Hunt**
 
 - Acceptance Criteria
 
@@ -142,9 +124,7 @@ As logged in user, I would like to
 ***
 
 ## 3. Search
-As a logged in or anonymous user I would like to
-
-`be able to use a search bar in order to search for a user or song discussion that I am interested in.`
+As a logged in or anonymous user I would like to **be able to use a search bar in order to search for a user or song discussion that I am interested in.**
 
 - Acceptance Criteria
 	* I should be able to click inside of a search bar that is located on any page of this application
@@ -155,9 +135,7 @@ As a logged in or anonymous user I would like to
 ***
 
 ## 4. SONG DISCUSSION
-As a logged in user, I would like to 
-
-`create a new comment so that I can discuss songs that I feel strongly about`
+As a logged in user, I would like to **create a new comment so that I can discuss songs that I feel strongly about**
 
 - ACCEPTANCE CRITERIA:
 	* I would like to have a text input on a song page that allows me to type my comment before submitting it
@@ -166,24 +144,20 @@ As a logged in user, I would like to
 	* If I want to reply to someone elses comment, I want to click a 'reply' button so that a text input pops up for me to type my reply into, and have that reply already reference/tag whoever I am replying to
 	* Once I hit the reply button, the input box should go away and the reply should pop up last in the replies section of that comment
 
-As a logged in user
-
-`I would like to look at my/other user's comments so that I can participate in discussions`
+As a logged in user I would like to **look at my/other user's comments so that I can participate in discussions**
 
 - ACCEPTANCE CRITERIA:
 	* I would like to see all comments that I've made on my profile page, and also be able to find my comments in their respective song discussions
 	* I would to see the user's name, profile picture, header, time since posted, and message to be seen on every comment
 	* I would like the up-vote and reply buttons to be on the as well, including a dropdown menu with buttons to edit, delete, and report the comment
 
-As a logged in user I would like to 
-
-`edit my comments so that I can fix typos or change my mind about what I've said`
+As a logged in user I would like to **edit my comments so that I can fix typos or change my mind about what I've said**
 
 - ACCEPTANCE CRITERIA:
 	* I would like to click an 'edit' button on my comment that will pop up a text input with my previous comment in it so that I can edit it
 	* Once I'm done editing my comment, I should click an 'update' button that will close the text input and change my comment that was there before to the new edited version
 
-As a logged in user, I would like to delete my comments so that I can make sure no one sees my mistakes
+As a logged in user, I would like to **delete my comments so that I can make sure no one sees my mistakes**
 
 - ACCEPTANCE CRITERIA:
 	* I would like to click a 'delete' button on my comment that will visibly remove my comment from the song discussion, as well as my profile page
@@ -191,9 +165,7 @@ As a logged in user, I would like to delete my comments so that I can make sure 
 ***
 
 ## 5. Song/Posts(list of song/posts)
-As a logged in / anonymous user, I would like to 
-
-`Read the list of song/posts so that I can see the highest rated song/posts and highest rated comments (or the latest song/posts & comments?)`
+As a logged in / anonymous user, I would like to **Read the list of song/posts so that I can see the highest rated song/posts and highest rated comments (or the latest song/posts & comments?)**
 
 - Acceptance Criteria
 	
@@ -205,15 +177,13 @@ As a logged in / anonymous user, I would like to
 		- amount of comments
 
 
-`Click on one of the song/posts so that I can go to the song discussion page`
+As a logged in / anonymous user, I would like to **Click on one of the song/posts so that I can go to the song discussion page**
 
 * Acceptance Criteria
 	- I should be able to:
 		- click on each songs/posts that it sends me to the song discussion page (/posts/:postId)
 
-As a logged in user, I would like to 
-
-`Up-vote/un-vote for a post without refreshing the page so that I can keep reading other posts without going back to the top of the page or going to the song discussion page`
+As a logged in user, I would like to **Up-vote/un-vote for a post without refreshing the page so that I can keep reading other posts without going back to the top of the page or going to the song discussion page**
 
 * Acceptance Criteria
 	- I should be able to:
@@ -230,7 +200,7 @@ As a logged in user, I would like to
 		- up-vote, and if they clicked on the button it will send them to the sign-up/log-in page (`/users/signup` or `/users/login` )
 
 
-`Post a song so that I can discuss about a song with other users`
+As a logged in user, I would like to **Post a song so that I can discuss about a song with other users**
 * Acceptance Criteria
 	- I should be able to:
 		- see a `CREATE POST` button and click on it
@@ -248,7 +218,7 @@ As a logged in user, I would like to
 	- anonymous users shouldn't be able to:
 		- see the Create Post button
 
-`Edit my post so that I can change the title, short descriptions, link and details`
+As a logged in user, I would like to **Edit my post so that I can change the title, short descriptions, link and details**
 * Acceptance Criteria
 	- I should be able to:
 		- see an edit (`UPDATE`) button only on my post (/posts/:postId)
@@ -268,7 +238,7 @@ As a logged in user, I would like to
 		- visit the editing page of my post(/posts/edit)
 
 
-`Delete my post so that everybody can no longer see or discuss on the post`
+As a logged in user, I would like to **Delete my post so that everybody can no longer see or discuss on the post**
 * Acceptance Criteria
 	- I should be able to:
 		- see a `DELETE` button on my post (/posts/:postId)
