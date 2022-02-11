@@ -1,28 +1,34 @@
-## This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
+## This web app uses the following API routes to dynamically update the page for a single-page-app-like feel for specific features.
 ***
-### POST /users
+### /USERS
+
+#### POST /users
 An anonymous user can create an account.
 
-### UPDATE /users/:id
+#### POST /users/:id
 A logged in user can update their user account.
 
-### DELETE /users/:id
+#### DELETE /users/:id
 A logged in user can change their active status to false on their account.
+***
+### /POSTS
 
-### POST /api/posts
+#### POST /api/posts
 A logged in user can create a song post.
 
-### POST /api/comments
-A Logged in user can create a comment.
-
-### PUT /api/posts/:id
+#### PUT /api/posts/:id
 A logged in user can update their post.
 
-### PUT /api/comments/:id
+#### DELETE /api/posts/:id
+A logged in user can delete their post.
+***
+### /COMMENTS
+
+#### POST /api/comments
+A Logged in user can create a comment.
+
+#### PUT /api/comments/:id
 A logged in user can update their comments.
 
-### DELETE /api/posts/:id
-A logged in user can delete their post.
-
-### DELETE /api/comments/:id
+#### DELETE /api/comments/:id
 A logged in user can delete their comment.
