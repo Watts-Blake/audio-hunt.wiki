@@ -2,7 +2,7 @@
 ***
 ### /USERS
 
-#### `POST /users/:id` - A logged in user can update their user account.
+#### `PUT /users/:id` - A logged in user can update their user account.
 
 #### `DELETE /users/:id` - A logged in user can change their active status to false on their account.
 ***
@@ -13,8 +13,6 @@
 #### `DELETE /api/posts/:id` - A logged in user can delete their post.
 ***
 ### /COMMENTS
-
-#### `POST /api/comments` - A Logged in user can create a comment.
 
 #### `PUT /api/comments/:id` - A logged in user can update their comments.
 
