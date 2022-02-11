@@ -13,9 +13,6 @@ A logged in user can change their active status to false on their account.
 ***
 ### /POSTS
 
-#### POST /api/posts
-A logged in user can create a song post.
-
 #### PUT /api/posts/:id
 A logged in user can update their post.
 
