@@ -13,6 +13,7 @@
 **Homepage** This page displays homepage that displays the top 20 songs/posts (or latest songs/posts)
 <!-- is / our homepage routes?? or /posts ? -->
 - GET /
+- GET /posts **=> Redirect to /**
 
 ## /songs/:songId
 **Song Posts** This page displays a song post and all of the comments on the post. 
