@@ -9,7 +9,7 @@
 **Sign up page**
 This page displays a signup form.
 - `GET /signup` - **Gets the sign-up form/sign-up page** 
-- `POST /users` - **Create the new user**
+- `POST /users` - **Create the new user (redirects to GET "/")**
 ***
 ## /
 **Homepage**
