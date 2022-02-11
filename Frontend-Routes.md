@@ -31,7 +31,9 @@
 ***
 ## /users/:id
 - `GET /users/:id` - Get a user's profile page
-- `GET /users/:id/edit` - Get the edit page to the user's profile page
+- `GET /users/:id/edit` - Get the edit page for the user's profile page
+
+
 <!-- - POST /users/:id API ROUTE -->
 <!-- DELETE API ROUTE -->
 
