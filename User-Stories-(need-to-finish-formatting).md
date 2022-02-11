@@ -1,127 +1,94 @@
 # USER STORIES
 
-## 1. SIGN UP ------------------------------
+## 1. Profile Page
+
+---
+
 ### As an anonymous user, I would like to create a new user account so that I can access all of the sites functionality
-#### ACCEPTANCE CRITERIA:
-* I would like to click a button that takes me to the sign up page
-* I want to enter:
-  * my email
-  * username
-  * preferred password (and confirm password)
-  * a required button that can be checked to verify that I am at least 16 y/o
-  * captcha to verify that I am not a robot
 
-* I want to click a 'continue' button to take me to another page so I can enter in:
-  * a bio
-  * personal website
-  * (bonus) genres that I'm interested in
-* Once I finish set up, I want to be redirected to my new profile page
-* If I enter invalid data on the sign-up form:
-  * I would like to be informed of the validations I failed to pass
-  * have the form repopulated with my valid entries (except my password).
-
-### As a logged in user, I would like to be able to look at my new profile information so that I can see all the information regarding my account
 #### ACCEPTANCE CRITERIA:
-* I should be able to see my:
-  * username
-  * display name
-  * what day I joined on
-  * song discussions that I have posted
-  * bio
-  * personal website
-  * genre preferences
-  * the most recent song discussions I have commented on
-  * (bonus) songs I've up-voted
-  * (bonus) my daily streak for visiting the website
-* I would like to click a button anywhere on the site that can take me to my profile page
+
+- I would like to click a button that takes me to the sign up page
+- I want to enter:
+
+  - my email
+  - username
+  - preferred password (and confirm password)
+  - a required button that can be checked to verify that I am at least 16 y/o
+  - captcha to verify that I am not a robot
+
+- I want to click a 'continue' button to take me to another page so I can enter in:
+  - a bio
+  - personal website
+  - (bonus) genres that I'm interested in
+- Once I finish set up, I want to be redirected to my new profile page
+- If I enter invalid data on the sign-up form:
+  - I would like to be informed of the validations I failed to pass
+  - have the form repopulated with my valid entries (except my password).
+
+### As a logged in user, I would like to be able to read my profile information so that I can see all the information regarding my account
+
+#### ACCEPTANCE CRITERIA:
+
+- I should be able to read my:
+
+  - username
+  - display name
+  - what day I joined on
+  - song discussions that I have posted
+  - bio
+  - personal website link
+  - genre preferences
+  - the most recent song discussions I have commented on
+  - I would like to click a button anywhere on the site that can take me to my profile page
+  - (bonus) songs I've up-voted
+  - (bonus) my daily streak for visiting the website
+
+  ### As a logged in or anonymous user I want to be able to
+
+* Read another users profile information so that I can see all the information regarding my account
+
+#### Acceptance Criteria
+
+- I should be able to read another users
+  - username
+  - display name
+  - what day they joined on
+  - song discussions they have posted
+  - bio
+  - personal website link
+  - genre preferences
+  - the most recent song discussions they have commented on
+  - (bonus) songs they have up-voted
+  - (bonus) their daily streak for visiting the website
 
 ### As a logged in user, I would like to edit my profile page/settings so that I can keep my account up to date
+
 #### ACCEPTANCE CRITERIA:
-* I want to be able to click a button that can take me to a page to edit my profile
-* I want to be able to edit my:
-  * display name
-  * email
-  * website
-  * profile picture
-* Once I'm done editing I want to be able to click a button to save my changes and get redirected back to my profile page
+
+- I want to be able to click a button that can take me to a page to edit my profile
+- Upon being redirected to my settings page I want to be able to update my
+  - display name
+  - email
+  - website
+  - profile picture
+- Once I am done updating my settings I want to be able to click a button to save my changes and redirect me back to my profile page upon clicking.
+  - I want to be able to click a button that will take me to a page to update my post
+- Upon clicking on that button I want to be able to update the context of my post.
+- Once I am finished updating my post I would like a button that would save my updated post and redirect me back to my profile page upon clicking.
+  - I want to be able to click a button that will take me to a page to update my comment
+- Upon clicking on that button I want to be able to update the context of my comment.
+- Once I am finished updating my comment I would like a button that would save my updated comment and redirect me back to my profile page upon clicking.
 
 ### As a logged in user, I would like to be able to change my account status to inactive so that I can take a break from Audio Hunt
+
 #### ACCEPTANCE CRITERIA:
-* I want to be able to click a button that will pop up a message for me to confirm deactivation of my account
-* Once I click the 'OK' button, my account status should change to inactive and I should be logged out and redirected to the home page as an anonymous user
 
-
-## 2. Profile Page ------------------------------
-### As a user logged in user I want to be able to
-* Create a new song discussion post from my user profile page.
-#### Acceptance Criteria
-    * Will have a button that when clicked will take me to a form to fill out
-        * That form will accept the
-            * Song in discussion
-            * Title of the post
-            * Context of the post
-            * Genre Tag of the post (Bonus)
-        * The form will have a button that when clicked
-
-### As a logged in user I want to be able to
-* Read my profile information so that I can see all the information regarding my account
-#### Acceptance Criteria
-
-* I should be able to read my:
-        * username
-        * display name
-        * what day I joined on
-        * song discussions that I have posted
-        * bio
-        * personal website link
-        * genre preferences
-        * the most recent song discussions I have commented on
-        * I would like to click a button anywhere on the site that can take me to my profile page
-        * (bonus) songs I've up-voted
-        * (bonus) my daily streak for visiting the website
-
-### As a logged in or anonymous user I want to be able to
-* Read another users profile information so that I can see all the information regarding my account
-#### Acceptance Criteria
-
-* I should be able to read another users
-        * username
-        * display name
-        * what day they joined on
-        * song discussions they have posted
-        * bio
-        * personal website link
-        * genre preferences
-        * the most recent song discussions they have commented on
-        * (bonus) songs they have up-voted
-        * (bonus) their daily streak for visiting the website
-
-### As a logged in user I would like to be able to
-* Update my profile settings, song discussion posts and comments on posts so that I can keep my account and content up to date.
-#### Acceptance Criteria
-
-* I want to be able to click a button that can take me to a page to edit my profile
-* Upon being redirected to my settings page I want to be able to update my
-        * display name
-        * email
-        * website
-        * profile picture
-* Once I am done updating my settings I want to be able to click a button to save my changes and redirect me back to my profile page upon clicking.
-        * I want to be able to click a button that will take me to a page to update my post
-* Upon clicking on that button I want to be able to update the context of my post.
-* Once I am finished updating my post I would like a button that would save my updated post and redirect me back to my profile page upon clicking.
-        * I want to be able to click a button that will take me to a page to update my comment
-* Upon clicking on that button I want to be able to update the context of my comment.
-* Once I am finished updating my comment I would like a button that would save my updated comment and redirect me back to my profile page upon clicking.
-
-### As logged in user, I would like to
-* (Delete) be able to change my account status to inactive so that I can take a break from Audio Hunt
-#### Acceptance Criteria
-
-    * I want to be able to click a button that will pop up a message for me to confirm deactivation of my account
-    * Once I click the 'OK' button, my account status should change to inactive and I should be logged out and redirected to the home page as an anonymous user.
-
-## 3. Search ------------------------------
+- I want to be able to click a button that will pop up a message for me to confirm deactivation of my account
+- Once I click the 'OK' button, my account status should change to inactive and I should be logged out and redirected to the home page as an anonymous user
+***
+## 2. Search 
+***
 ### As a logged in or anonymous user I want to be able to use a search bar in order to search for a user or song discussion that I am interested in.
 #### Acceptance Criteria
 * I should be able to click inside of a search bar that is located on any page of this application
@@ -129,8 +96,9 @@
 * once I am finished typing I would like to either press enter or click a button that will redirect me to a search results page 
 * that search result page should READ relevant song discussions or profiles to what I searched.
 
-
-## 4. SONG DISCUSSION ------------------------------
+***
+## 3. SONG DISCUSSION 
+***
 ### As a logged in user, I would like to create a new comment so that I can discuss songs that I feel strongly about
 #### ACCEPTANCE CRITERIA:
 * I would like to have a text input on a song page that allows me to type my comment before submitting it
@@ -154,8 +122,9 @@
 #### ACCEPTANCE CRITERIA:
 * I would like to click a 'delete' button on my comment that will visibly remove my comment from the song discussion, as well as my profile page
 
-
-## 5. Song/Posts(list of song/posts) ------------------------------
+***
+## 4. Song/Posts(list of song/posts) 
+***
 ### As a logged in / anonymous user, I would like to 
 `Read the list of song/posts so that I can see the highest rated song/posts and highest rated comments (or the latest song/posts & comments?)`
 
