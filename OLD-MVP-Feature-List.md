@@ -184,7 +184,7 @@ As a logged in user I would like to
 	* Once I'm done editing my comment, I should click an 'update' button that will close the text input and change my comment that was there before to the new edited version
 
 As a logged in user, I would like to delete my comments so that I can make sure no one sees my mistakes
--
+
 - ACCEPTANCE CRITERIA:
 	* I would like to click a 'delete' button on my comment that will visibly remove my comment from the song discussion, as well as my profile page
 
