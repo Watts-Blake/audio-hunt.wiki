@@ -96,31 +96,6 @@
         * (bonus) songs they have up-voted
         * (bonus) their daily streak for visiting the website
 
-### As a logged in user I would like to be able to
-* Update my profile settings, song discussion posts and comments on posts so that I can keep my account and content up to date.
-#### Acceptance Criteria
-
-* I want to be able to click a button that can take me to a page to edit my profile
-* Upon being redirected to my settings page I want to be able to update my
-        * display name
-        * email
-        * website
-        * profile picture
-* Once I am done updating my settings I want to be able to click a button to save my changes and redirect me back to my profile page upon clicking.
-        * I want to be able to click a button that will take me to a page to update my post
-* Upon clicking on that button I want to be able to update the context of my post.
-* Once I am finished updating my post I would like a button that would save my updated post and redirect me back to my profile page upon clicking.
-        * I want to be able to click a button that will take me to a page to update my comment
-* Upon clicking on that button I want to be able to update the context of my comment.
-* Once I am finished updating my comment I would like a button that would save my updated comment and redirect me back to my profile page upon clicking.
-
-### As logged in user, I would like to
-* (Delete) be able to change my account status to inactive so that I can take a break from Audio Hunt
-#### Acceptance Criteria
-
-    * I want to be able to click a button that will pop up a message for me to confirm deactivation of my account
-    * Once I click the 'OK' button, my account status should change to inactive and I should be logged out and redirected to the home page as an anonymous user.
-
 ## 3. Search ------------------------------
 ### As a logged in or anonymous user I want to be able to use a search bar in order to search for a user or song discussion that I am interested in.
 #### Acceptance Criteria
