@@ -1,6 +1,6 @@
 # MVP FEATURES:
 
-## 1. Profiles
+## 1. User Accounts
 ### All users can
 * Create/sign-up for a user account
 * Use a demo log in to try the site
