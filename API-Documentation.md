@@ -6,7 +6,7 @@
 
 #### `DELETE /users/:id` - A logged in user can change their active status to false on their account.
 ***
-### /POSTS
+### /POSTS - (??? SHOULD ALL OF THESE ACTUALLY JUST BE FRONTEND ROUTES ???)
 
 #### `PUT /api/posts/:id` - A logged in user can update their post.
 
