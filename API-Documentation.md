@@ -14,6 +14,8 @@
 ***
 ### /COMMENTS
 
+### `PUT /api/comments` - A logged in user can create a comment.
+
 #### `PUT /api/comments/:id` - A logged in user can update their comments.
 
 #### `DELETE /api/comments/:id` - A logged in user can delete their comment.
