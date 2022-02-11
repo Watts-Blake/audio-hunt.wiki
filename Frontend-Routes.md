@@ -4,37 +4,36 @@
 **Log in page**  This page displays a log in form
 - GET /login
 - POST /login -->
-
+***
 ## /signup
 **Sign up page**
 This page displays a signup form.
-- GET /signup
-- POST /users
-
+- `GET /signup` - **Gets the sign-up form/sign-up page** 
+- `POST /users` - **Create the new user**
+***
 ## /
 **Homepage**
 This page displays homepage that displays the top 20 songs/posts (or latest songs/posts)
 <!-- is / our homepage routes?? or /posts ? -->
-- GET /
-- GET /posts **(redirects to GET "/")**
-
+- `GET /` - **Get the home page**
+- `GET /posts` - **(redirects to GET "/")**
+***
 ## /posts/:id
 **Song Posts**
 This page displays a particular song post and all of the comments on that post. 
 `Users can make, edit, and delete their own comments, and read comments from all users.`
 
-- **Get a song post** GET /posts/:id
-- **Get a form to create a song post** GET /posts/add
-- **Post a song post** POST /posts/
-- **Get the edit page for a song post** GET /posts/:id/edit
-- **Update a song post** POST /posts/:id
-- **Get the delete page for a song post** GET /posts/:id/delete
-- **Delete a song post** POST /posts/:id/delete
-
-
+- `GET /posts/:id` - **Get a song post** 
+- `GET /posts/add` - **Get a form to create a song post**
+- `POST /posts/` - **Post a song post** 
+- `GET /posts/:id/edit` - **Get the edit page for a song post** 
+- `POST /posts/:id` - **Update a song post** 
+- `GET /posts/:id/delete` - **Get the delete page for a song post** 
+- `POST /posts/:id/delete` - **Delete a song post** 
+***
 ## /users/:id
-- GET /users/:id
-- GET /users/:id/edit
+- `GET /users/:id` - **Get a user's profile page** 
+- `GET /users/:id/edit` - **Get the edit page to the user's profile page**
 <!-- - POST /users/:id API ROUTE -->
 <!-- DELETE API ROUTE -->
 
