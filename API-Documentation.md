@@ -2,30 +2,22 @@
 ***
 ### /USERS
 
-#### `POST /users`
-An anonymous user can create an account.
+#### `POST /users` - An anonymous user can create an account.
 
-#### `POST /users/:id`
-A logged in user can update their user account.
+#### `POST /users/:id` - A logged in user can update their user account.
 
-#### `DELETE /users/:id`
-A logged in user can change their active status to false on their account.
+#### `DELETE /users/:id` - A logged in user can change their active status to false on their account.
 ***
 ### /POSTS
 
-#### `PUT /api/posts/:id`
-A logged in user can update their post.
+#### `PUT /api/posts/:id` - A logged in user can update their post.
 
-#### `DELETE /api/posts/:id`
-A logged in user can delete their post.
+#### `DELETE /api/posts/:id` - A logged in user can delete their post.
 ***
 ### /COMMENTS
 
-#### `POST /api/comments`
-A Logged in user can create a comment.
+#### `POST /api/comments` - A Logged in user can create a comment.
 
-#### `PUT /api/comments/:id`
-A logged in user can update their comments.
+#### `PUT /api/comments/:id` - A logged in user can update their comments.
 
-#### `DELETE /api/comments/:id`
-A logged in user can delete their comment.
+#### `DELETE /api/comments/:id` - A logged in user can delete their comment.
