@@ -1,8 +1,8 @@
 # USER STORIES
 
-## 1. SIGN UP ------------------------------
+## 1. SIGN UP
 As an anonymous user, I would like to 
--
+
 `create a new user account so that I can access all of the sites functionality`
 
 - ACCEPTANCE CRITERIA:
@@ -25,7 +25,7 @@ As an anonymous user, I would like to
 
 
 As a logged in user, I would like to 
--
+
 `be able to look at my new profile information so that I can see all the information regarding my account`
 - ACCEPTANCE CRITERIA:
 	* I should be able to see my:
@@ -43,7 +43,7 @@ As a logged in user, I would like to
 
 
 As a logged in user, I would like to 
--
+
 `edit my profile page/settings so that I can keep my account up to date`
 - ACCEPTANCE CRITERIA:
 	* I want to be able to click a button that can take me to a page to edit my profile
@@ -56,16 +56,16 @@ As a logged in user, I would like to
 
 
 As a logged in user, I would like to 
--
+
 `be able to change my account status to inactive so that I can take a break from Audio Hunt`
 - ACCEPTANCE CRITERIA:
 	* I want to be able to click a button that will pop up a message for me to confirm deactivation of my account
 	* Once I click the 'OK' button, my account status should change to inactive and I should be logged out and redirected to the home page as an anonymous user
 
-
-## 2. Profile Page ------------------------------
+***
+## 2. Profile Page
 As a user logged in user I want to be able to
--
+
 `Create a new song discussion post from my user profile page.`
 - Acceptance Criteria
 	* Will have a button that when clicked will take me to a form to fill out
@@ -77,7 +77,7 @@ As a user logged in user I want to be able to
 		* The form will have a button that when clicked
 
 As a logged in user I want to be able to
--
+
 `Read my profile information so that I can see all the information regarding my account`
 - Acceptance Criteria
 	* I should be able to read my:
@@ -94,7 +94,7 @@ As a logged in user I want to be able to
 		* (bonus) my daily streak for visiting the website
 
 As a logged in or anonymous user I want to be able to
--
+
 `Read another users profile information so that I can see all the information regarding my account`
 
 - Acceptance Criteria
@@ -111,7 +111,7 @@ As a logged in or anonymous user I want to be able to
 		* (bonus) their daily streak for visiting the website
 
 As a logged in user I would like to be able to
--
+
 `Update my profile settings, song discussion posts and comments on posts so that I can keep my account and content up to date.`
 
 - Acceptance Criteria
@@ -131,7 +131,7 @@ As a logged in user I would like to be able to
 	* Once I am finished updating my comment I would like a button that would save my updated comment and redirect me back to my profile page upon clicking.
 
 As logged in user, I would like to
--
+
 `(Delete) be able to change my account status to inactive so that I can take a break from Audio Hunt`
 
 - Acceptance Criteria
@@ -139,9 +139,11 @@ As logged in user, I would like to
 	* I want to be able to click a button that will pop up a message for me to confirm deactivation of my account
 	* Once I click the 'OK' button, my account status should change to inactive and I should be logged out and redirected to the home page as an anonymous user.
 
-## 3. Search ------------------------------
+***
+
+## 3. Search
 As a logged in or anonymous user I would like to
--
+
 `be able to use a search bar in order to search for a user or song discussion that I am interested in.`
 
 - Acceptance Criteria
@@ -150,10 +152,11 @@ As a logged in or anonymous user I would like to
 	* once I am finished typing I would like to either press enter or click a button that will redirect me to a search results page 
 	* that search result page should READ relevant song discussions or profiles to what I searched.
 
+***
 
-## 4. SONG DISCUSSION ------------------------------
+## 4. SONG DISCUSSION
 As a logged in user, I would like to 
--
+
 `create a new comment so that I can discuss songs that I feel strongly about`
 
 - ACCEPTANCE CRITERIA:
@@ -164,7 +167,7 @@ As a logged in user, I would like to
 	* Once I hit the reply button, the input box should go away and the reply should pop up last in the replies section of that comment
 
 As a logged in user
--
+
 `I would like to look at my/other user's comments so that I can participate in discussions`
 
 - ACCEPTANCE CRITERIA:
@@ -173,7 +176,7 @@ As a logged in user
 	* I would like the up-vote and reply buttons to be on the as well, including a dropdown menu with buttons to edit, delete, and report the comment
 
 As a logged in user I would like to 
--
+
 `edit my comments so that I can fix typos or change my mind about what I've said`
 
 - ACCEPTANCE CRITERIA:
@@ -185,10 +188,10 @@ As a logged in user, I would like to delete my comments so that I can make sure 
 - ACCEPTANCE CRITERIA:
 	* I would like to click a 'delete' button on my comment that will visibly remove my comment from the song discussion, as well as my profile page
 
+***
 
-## 5. Song/Posts(list of song/posts) ------------------------------- 
+## 5. Song/Posts(list of song/posts)
 As a logged in / anonymous user, I would like to 
--
 
 `Read the list of song/posts so that I can see the highest rated song/posts and highest rated comments (or the latest song/posts & comments?)`
 
@@ -209,7 +212,7 @@ As a logged in / anonymous user, I would like to
 		- click on each songs/posts that it sends me to the song discussion page (/posts/:postId)
 
 As a logged in user, I would like to 
--
+
 `Up-vote/un-vote for a post without refreshing the page so that I can keep reading other posts without going back to the top of the page or going to the song discussion page`
 
 * Acceptance Criteria
