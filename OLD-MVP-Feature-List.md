@@ -3,7 +3,7 @@
 ## 1. SIGN UP ------------------------------
 As an anonymous user, I would like to 
 -
-create a new user account so that I can access all of the sites functionality
+`create a new user account so that I can access all of the sites functionality`
 
 - ACCEPTANCE CRITERIA:
 	* I would like to click a button that takes me to the sign up page
