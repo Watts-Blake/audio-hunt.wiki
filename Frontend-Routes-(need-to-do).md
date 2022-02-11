@@ -1,17 +1,48 @@
-## User-facing routes
-# /login
-# Log in page
-This page displays a log in form
+# User-Facing Routes
+<!-- ## /login
+**Log in page**  This page displays a log in form
+- GET /login
+- POST /login -->
 
-# GET /login
-# POST /login
-# /signup
-This page displays a signup form.
+## /signup
+**Sign up page**  This page displays a signup form.
+- GET /signup
+- POST /users
 
-## Sign up page
-# GET /signup
-# POST /signup
-/
+## /
+**Homepage** This page displays homepage that displays the top 20 songs/posts (or latest songs/posts)
+<!-- is / our homepage routes?? or /posts ? -->
+- GET /
+
+## /songs/:songId
+**Song Posts** This page displays a song post and all of the comments on the post. 
+-	Users can make, look at, edit, delete comments on the page `(Users can only edit, delete their own comments)`
+
+- **Read a song post** GET /songs/:songId
+- **Read a create song post page** GET /songs/add
+- **Post a song post** POST /songs/
+- **Read a edit song post page** GET /songs/:songId/edit
+- **Update a song post** POST /songs/:songId
+- **Read a delete song post page** GET /songs/:songId/delete
+- **Delete a song post** POST /songs/:songId/delete
+
+
+## /users/:id
+- GET /users/:id
+- GET /users/:id/edit
+<!-- - POST /users/:id API ROUTE -->
+<!-- DELETE API ROUTE -->
+
+
+
+<!-- 
+## /songs/:songId/comments
+**Comments**
+- 
+
+
+
+
 This page displays the ten most recent FauxTweets and their FauxLikes, as well as a navigation bar with login/signup or logout buttons. Each FauxTweet has an update and delete button if it belongs to the currently logged in user. Logged in users can FauxLike the FauxTweets on this page.
 
 # GET /
@@ -28,4 +59,5 @@ This page displays individual FauxTweets with associated FauxComments and FauxLi
 # POST /fauxtweets/:id/fauxlikes
 # DELETE /fauxtweets/:id/fauxlikes
 # POST /fauxtweets/:id/fauxcomments
-# DELETE /fauxtweets/:id/fauxcomments
+# DELETE /fauxtweets/:id/fauxcomments -->
+
