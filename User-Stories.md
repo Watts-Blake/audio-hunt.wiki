@@ -12,16 +12,12 @@
 - I want to enter:
 
   - my email
+  - optional bio (accepts null)
   - username
   - preferred password (and confirm password)
   - a required button that can be checked to verify that I am at least 16 y/o
-  - captcha to verify that I am not a robot
 
-- I want to click a 'continue' button to take me to another page so I can enter in:
-  - a bio
-  - personal website
-  - (bonus) genres that I'm interested in
-- Once I finish set up, I want to be redirected to my new profile page
+- I want to click a 'signup' button to will create my account and log me in.
 - If I enter invalid data on the sign-up form:
   - I would like to be informed of the validations I failed to pass
   - have the form repopulated with my valid entries (except my password).
@@ -34,15 +30,12 @@
 
   - username
   - display name
-  - what day I joined on
   - song discussions that I have posted
+  - header
   - bio
-  - personal website link
-  - genre preferences
+  - email
   - the most recent song discussions I have commented on
   - I would like to click a button anywhere on the site that can take me to my profile page
-  - (bonus) songs I've up-voted
-  - (bonus) my daily streak for visiting the website
 
   ### As a logged in or anonymous user I want to be able to
 
@@ -53,14 +46,12 @@
 - I should be able to read another users
   - username
   - display name
-  - what day they joined on
   - song discussions they have posted
+  - header
   - bio
-  - personal website link
-  - genre preferences
+  - email
   - the most recent song discussions they have commented on
-  - (bonus) songs they have up-voted
-  - (bonus) their daily streak for visiting the website
+
 
 ### As a logged in user, I would like to edit my profile page/settings so that I can keep my account up to date
 
@@ -70,7 +61,8 @@
 - Upon being redirected to my settings page I want to be able to update my
   - display name
   - email
-  - website
+  - bio
+  - header
   - profile picture
 - Once I am done updating my settings I want to be able to click a button to save my changes and redirect me back to my profile page upon clicking.
   - I want to be able to click a button that will take me to a page to update my post
@@ -89,7 +81,7 @@
 ***
 ## 2. Search 
 ***
-### As a logged in or anonymous user I want to be able to use a search bar in order to search for a user or song discussion that I am interested in.
+### As a logged in or anonymous user I want to be able to use a search bar in order to search for a song discussion that I am interested in.
 #### Acceptance Criteria
 * I should be able to click inside of a search bar that is located on any page of this application
 * upon clicking on this search bar I should be able to type a relevant query of something that I am interested in.
@@ -103,15 +95,14 @@
 #### ACCEPTANCE CRITERIA:
 * I would like to have a text input on a song page that allows me to type my comment before submitting it
 * I want to be able to click a button to post my comment on the song page
-* Once my comment is posted, it should show up in the discussion section and be highlighted so I know which one is mine
-* If I want to reply to someone elses comment, I want to click a 'reply' button so that a text input pops up for me to type my reply into, and have that reply already reference/tag whoever I am replying to
+* Once my comment is posted, it should show up in the discussion section
 * Once I hit the reply button, the input box should go away and the reply should pop up last in the replies section of that comment
 
 ### As a logged in user, I would like to look at my/other user's comments so that I can participate in discussions
 #### ACCEPTANCE CRITERIA:
 * I would like to see all comments that I've made on my profile page, and also be able to find my comments in their respective song discussions
 * I would to see the user's name, profile picture, header, time since posted, and message to be seen on every comment
-* I would like the up-vote and reply buttons to be on the as well, including a dropdown menu with buttons to edit, delete, and report the comment
+
 
 ### As a logged in user, I would like to edit my comments so that I can fix typos or change my mind about what I've said
 #### ACCEPTANCE CRITERIA:
@@ -133,7 +124,6 @@
 		-	the highest rated song/posts and highest rated comments on the home page (/posts) that displays:
 			- headline(title of song/posts)
 			- short description
-			- amount of up-votes (button)
 			- amount of comments
 
 
@@ -142,24 +132,6 @@
 * Acceptance Criteria
 	- I should be able to:
 		- click on each songs/posts that it sends me to the song discussion page (/posts/:postId)
-
-### As a logged in user, I would like to 
-`Up-vote/un-vote for a post without refreshing the page so that I can keep reading other posts without going back to the top of the page or going to the song discussion page`
-
-* Acceptance Criteria
-	- I should be able to:
-		- see which songs/posts I have up-voted from the color of the up-vote buttons
-		- `(CREATE?)`click on an up-vote button on a song/post
-		- increment the amount of up-vote by 1 & change button's color right away (without refreshing the page)
-		- un-vote`(UPDATE/DELETE?)`, then decrement the amount of up-vote by 1 and change the color back to default if I click the button that I have already up-voted
-
-	- Other logged in users/anonymous users shouldn't be able to:
-		- see which song/posts I have up-voted
-		- un-vote what I have up-voted
-
-	- Anonymous users shouldn't be able to:
-		- up-vote, and if they clicked on the button it will send them to the sign-up/log-in page (`/users/signup` or `/users/login` )
-
 
 `Post a song so that I can discuss about a song with other users`
 * Acceptance Criteria
