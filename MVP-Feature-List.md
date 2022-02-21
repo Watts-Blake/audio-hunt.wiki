@@ -28,9 +28,8 @@
 * Update their own comments
 * Delete own their comments
 ***
-## 4. Search (Users or Songs)
-* All users can search for a user or a song post
-* Users can sort the search chronologically or by number of comments
+## 4. Search (Song Posts)
+* All users can search for a song post
 ***
 ## 5. [BONUS] Up-Votes for Posts
 ### All users can
