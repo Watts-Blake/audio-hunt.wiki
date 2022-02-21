@@ -5,12 +5,18 @@
 - GET /login
 - POST /login -->
 ***
-## /signup
+## /users/signup
 **SIGN UP PAGE** - This page displays a signup form. The form will include the following fields: name, email, username (@first_last), age verification checkbox, an optional bio, and a continue button. 
-- `GET /signup` - Gets the sign-up form/sign-up page
-- `POST /users` - Create a new user (redirects to GET "/")
+- `GET /users/signup` - Gets the sign-up form/sign-up page
+- `POST /users/signup` - Create a new user (redirects to GET "/")
 ***
-
+## users/login
+**Login Page** - This page dispplays the login page that displays the login form, link to the sign up page and a demo user button for ease of access
+- `GET /users/login` - Get the login page
+- `POST /users/login` - Will verify, login a user and give rights to certain website features
+***
+## /users/logout
+- `POST /users/logout` - Will logout a user and not alloow them to access certain website features
 ## /
 **HOMEPAGE** - This page displays homepage that displays the top 20 songs/posts (or latest songs/posts)
 - `GET /` - Get the home page
@@ -35,11 +41,6 @@
 ## /users/:id/comments
 **USER COMMENTS PAGE** 
 - `GET /users/:id/comments` - Get all of the user's comments on every song page
-
-
-
-<!-- - POST /users/:id API ROUTE -->
-<!-- DELETE API ROUTE -->
 
 
 
